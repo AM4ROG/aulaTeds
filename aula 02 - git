@@ -1,0 +1,8 @@
+git init
+git remote add origin git@github.com:AM4ROG/meu-projeto.git
+git branch -M main
+git push -u origin main
+
+git add meu-primeiro-projeto.txt
+git commit -m "adiciona nome ao README"
+git push
